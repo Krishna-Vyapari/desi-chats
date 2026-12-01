@@ -1,0 +1,153 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+#main-nav {
+  background-color: #ad1f76;
+}
+
+.hero {
+  background-color: #ad1f76;
+  color: white;
+  min-height: 90vh;
+  padding: 40px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.light {
+  font-weight: 400;
+}
+
+.intro {
+  max-width: 500px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.view-btn {
+  border: 2px solid white;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.order-btn {
+  background-color: white;
+  border: 2px solid white;
+  color: #ad1f76;
+  padding: 8px 24px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+#typed {
+  font-weight: 800;
+  min-height: 45px;
+}
+
+.menu-page {
+  background-color: #ad1f76;
+  color: white;
+  min-height: 90vh;
+  padding: 30px 8%;
+}
+
+.menu-page h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+#cat-nav {
+  background-color: #8a1860;
+  border-radius: 12px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 20px;
+  max-width: 600px;
+  margin: 30px auto 0;
+}
+
+.menu-grid p {
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid white;
+}
+
+.price {
+  text-align: right;
+  font-weight: 800;
+}
+
+#message {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.category {
+  display: none;
+}
+
+.contact-page {
+  background-color: #ad1f76;
+  color: white;
+  min-height: 90vh;
+  padding: 30px 8%;
+}
+
+.contact-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.contact-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  color: #ad1f76;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contact-box a {
+  color: #ad1f76;
+}
+
+.contact-item h3 {
+  margin: 0 0 4px 0;
+}
+
+.contact-item p {
+  margin: 0;
+}
+
+.note {
+  text-align: center;
+  margin-top: 20px;
+}
